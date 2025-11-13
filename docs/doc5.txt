@@ -1,0 +1,2 @@
+Manual bypass of safety interlock recorded during night shift.
+keyword: safety, override, violation

@@ -1,0 +1,4 @@
+,epoch1_encrypt_avg_time_s,full_rekey_time_s,forward_privacy_violation_rate,backward_privacy_violation_rate,authorized_recall,incremental_rekey_time_s,forward_privacy_violation_rate_v2,backward_privacy_violation_rate_v2,authorized_recall_v2
+V0_Baseline,-,-,-,-,-,-,-,-,-
+V1_FullRekey,0.0531655152638753,0.6629445552825928,0.0,0.75,1.0,-,-,-,-
+V2_IncrementalRekey,0.0450927416483561,-,-,-,-,0.8844077587127686,0.0,0.0,1.0

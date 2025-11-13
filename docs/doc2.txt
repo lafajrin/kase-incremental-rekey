@@ -1,0 +1,2 @@
+Valve pressure stabilized after manual override.
+keyword: pressure, valve, normal

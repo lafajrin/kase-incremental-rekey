@@ -1,0 +1,2 @@
+Chemical flow anomaly detected in treatment line.
+keyword: flow, anomaly, alert

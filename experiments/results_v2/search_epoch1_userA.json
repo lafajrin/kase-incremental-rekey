@@ -1,0 +1,13 @@
+{
+  "alert": [
+    "doc1",
+    "doc3"
+  ],
+  "pressure": [
+    "doc2"
+  ],
+  "security": [
+    "doc3"
+  ],
+  "override": []
+}

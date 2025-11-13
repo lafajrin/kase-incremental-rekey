@@ -1,0 +1,17 @@
+[
+  {
+    "id": "doc1",
+    "path": "docs/doc1.txt",
+    "keywords": ["temperature", "alert", "server"]
+  },
+  {
+    "id": "doc2",
+    "path": "docs/doc2.txt",
+    "keywords": ["pressure", "valve", "normal"]
+  },
+  {
+    "id": "doc3",
+    "path": "docs/doc3.txt",
+    "keywords": ["intrusion", "security", "alert"]
+  }
+]

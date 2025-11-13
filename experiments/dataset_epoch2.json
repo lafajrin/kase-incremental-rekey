@@ -1,0 +1,27 @@
+[
+  {
+    "id": "doc1",
+    "path": "docs/doc1.txt",
+    "keywords": ["temperature", "alert", "server"]
+  },
+  {
+    "id": "doc2",
+    "path": "docs/doc2.txt",
+    "keywords": ["pressure", "valve", "normal"]
+  },
+  {
+    "id": "doc3",
+    "path": "docs/doc3.txt",
+    "keywords": ["intrusion", "security", "alert"]
+  },
+  {
+    "id": "doc4",
+    "path": "docs/doc4.txt",
+    "keywords": ["flow", "anomaly", "alert"]
+  },
+  {
+    "id": "doc5",
+    "path": "docs/doc5.txt",
+    "keywords": ["safety", "override", "violation"]
+  }
+]

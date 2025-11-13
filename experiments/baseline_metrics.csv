@@ -1,0 +1,15 @@
+metric,value
+owner_keygen_time_s,0.08393168449401855
+encrypt_avg_time_s,0.030167420705159504
+aggregate_keygen_time_s,0.030811786651611328
+trapdoor_time_s[alert],0.031583309173583984
+search_time_s[alert],0.029623985290527344
+trapdoor_time_s[temperature],0.02898573875427246
+search_time_s[temperature],0.032941579818725586
+trapdoor_time_s[pressure],0.03714108467102051
+search_time_s[pressure],0.030705928802490234
+trapdoor_time_s[security],0.02923750877380371
+search_time_s[security],0.033745527267456055
+owner_key_size_bytes,0
+user_key_size_bytes,0
+index_size_bytes,0

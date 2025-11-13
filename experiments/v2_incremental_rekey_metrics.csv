@@ -1,0 +1,13 @@
+metric,value
+epoch1_keygen_time_s,0.05451083183288574
+epoch1_encrypt_avg_time_s,0.04509274164835612
+epoch1_search_avg_time_s_UserA,0.04180401563644409
+epoch1_index_size_bytes,0
+epoch2_incremental_encrypt_avg_time_s,0.04856427510579427
+epoch2_search_avg_time_s_UserA,0.0447811484336853
+epoch2_search_avg_time_s_UserB,0.04347878694534302
+epoch2_partial_index_size_bytes,0
+incremental_rekey_time_s,0.8844077587127686
+forward_privacy_violation_rate_v2,0.0
+backward_privacy_violation_rate_v2,0.0
+authorized_recall_v2,1.0
